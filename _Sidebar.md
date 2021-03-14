@@ -1,2 +1,2 @@
-Side
-Bar
+* HOME - Introduction, Features & Capabilities
+* Build, Setup & Execute
