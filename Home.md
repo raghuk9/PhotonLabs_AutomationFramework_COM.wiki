@@ -6,7 +6,7 @@ The Photon Labs Component Object Model (COM) Automation Framework is a Functiona
 
 # Table of Content
 * Overview
-* Setup
+* [Setup](https://github.com/raghuk9/PhotonLabs_AutomationFramework_COM/wiki/Build-COM-Jar-file,-Setup-and-Execution)
   * Pre Requisites
   * Building the jar
   * Supporting Files
