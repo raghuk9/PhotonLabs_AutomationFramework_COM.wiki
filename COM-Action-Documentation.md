@@ -5,6 +5,8 @@ Perform an **"Action"** on an **"Object"** ( identified by _ObjectIDType_ + _Obj
 
 The table below lists the "Actions" supported in the Framework which should be used to author the scripts in the Spreadsheet.
 
+# Action Documentation
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
