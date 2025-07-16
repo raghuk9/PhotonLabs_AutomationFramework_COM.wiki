@@ -17,7 +17,7 @@
 > * Functionalities Testcase sheets
 
 # Executing the Tests
-* Open Terminal and type “java -jar <JarFile>
+* Open Terminal and type “**java -jar** _JarFile_"
 * Test will run
 
 # Special Instructions
