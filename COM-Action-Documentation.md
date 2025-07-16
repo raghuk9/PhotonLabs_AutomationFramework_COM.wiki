@@ -18,7 +18,7 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:////Users/raghu_kr/Library/Group%20Containers/UBF8T346G9.Office/TemporaryItems/msohtmlclip/clip.htm">
 <link rel=File-List
 href="file:////Users/raghu_kr/Library/Group%20Containers/UBF8T346G9.Office/TemporaryItems/msohtmlclip/clip_filelist.xml">
-<style>
+
 <!--table
 	{mso-displayed-decimal-separator:"\.";
 	mso-displayed-thousand-separator:"\,";}
@@ -87,7 +87,7 @@ td
 	vertical-align:top;
 	white-space:normal;}
 -->
-</style>
+
 </head>
 
 <body link="#0563C1" vlink="#954F72">
